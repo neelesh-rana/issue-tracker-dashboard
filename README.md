@@ -62,7 +62,7 @@ http://localhost:8080
 
 ## Screenshots
 
-(Add project screenshots here)
+![img.png](img.png)
 
 ## Future Improvements
 
